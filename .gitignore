@@ -1,0 +1,23 @@
+.build/
+Build/
+.swiftpm/
+
+# Local build and packaging material
+.DS_Store
+.DerivedData/
+DerivedData/
+*.dSYM/
+*.app/
+*.dmg
+*.pkg
+*.zip
+*.app-backup/
+xcuserdata/
+*.xcuserstate
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+*.key
+*.pem
